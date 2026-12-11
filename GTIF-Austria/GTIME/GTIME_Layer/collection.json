@@ -25,6 +25,9 @@
       "title": "Multitemporal Vegetation Change Dynamics"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
   "thumbnail": "https://raw.githubusercontent.com/GTIF-Austria/public-catalog/refs/heads/main/assets/thumbnail_gtime_layer.png",
   "collection_group": "EO Adaptation Services",
   "endpointtype": "COG source",
@@ -61,6 +64,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 19080,
       "roles": [
         "collection-mirror"
       ]

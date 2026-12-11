@@ -14,8 +14,11 @@
       "rel": "parent",
       "href": "../collection.json",
       "type": "application/json",
-      "title": "Climate Threats"
+      "title": "Climate Hazards Statistics"
     }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
   ],
   "thumbnail": "https://picsum.photos/seed/picsum/536/354",
   "themes": [
@@ -31,7 +34,7 @@
   ],
   "collection_group": "Climate Change & Tourism",
   "endpointtype": "VectorTile source",
-  "title": "Climate Threats",
+  "title": "Climate Hazards Statistics",
   "extent": {
     "spatial": {
       "bbox": [
@@ -68,6 +71,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 14053,
       "roles": [
         "collection-mirror"
       ]

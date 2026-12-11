@@ -25,12 +25,15 @@
       "title": "Snow Depth Anomaly"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
   "themes": [
     "Climate Change & Tourism"
   ],
   "collection_group": "Climate Change & Tourism",
   "endpointtype": "COG source",
-  "title": "Snow Depth Anomaly",
+  "title": "Climate Hazards",
   "extent": {
     "spatial": {
       "bbox": [
@@ -63,6 +66,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 14826,
       "roles": [
         "collection-mirror"
       ]

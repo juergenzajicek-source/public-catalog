@@ -15,7 +15,7 @@
       "href": "./mobility_ihr_pm25_pm10/collection.json",
       "type": "application/json",
       "title": "Mobility Impact on PM2.5 and PM10 Concentrations",
-      "endpointtype": "VectorTile source",
+      "endpointtype": "tipg",
       "id": "mobility_ihr_pm25_pm10",
       "themes": [
         "mobility-transition"
@@ -33,7 +33,7 @@
     },
     {
       "rel": "service",
-      "href": "https://eoapi.workspace.gtif-eox.hub-otc.eox.at/vector/collections/public.timeseries_by_id/items?target_id={{feature.values_.id }}&f=json&limit=10000&geom-column=#.json",
+      "href": "https://eoapi.workspace.gtif-eox.hub-otc.eox.at/vector/collections/public.timeseries_by_id/items?target_id={{feature}}&f=json&limit=10000&geom-column=#.json",
       "type": "text/csv",
       "id": "timeseries",
       "method": "GET"
@@ -108,16 +108,10 @@
     "spatial": {
       "bbox": [
         [
-          9.5,
-          44.5,
-          18.0,
-          49.9
-        ],
-        [
-          9.5,
-          44.5,
-          18.0,
-          49.9
+          15.0,
+          47.69,
+          17.7,
+          48.5
         ]
       ]
     },
