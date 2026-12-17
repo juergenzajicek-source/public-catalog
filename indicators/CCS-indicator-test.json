@@ -19,7 +19,16 @@
     "train-station",
     "waste-to-energy",
     "pipeline-01",
-    "railway-01"
+    "railway-01",
+    "pipeline-02",
+    "railway-02",
+    "pipeline-03",
+    "railway-03",
+    "pipeline-04",
+    "railway-04",
+    "shipping-04",
+    "pipeline-05",
+    "railway-05"
   ],
   "Themes": [
     "CCS Landschaft"
